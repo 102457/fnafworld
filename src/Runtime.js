@@ -506,36 +506,381 @@ function pi(a, b) {
 }
 function xi(a) { a.Uh = a.h.df + a.P - a.h.xf; a.Vh = a.h.ef + a.U - a.h.zf }
 function yi(a) {
-    var b = a.h.Ub, c; for (c = 0; c < zb; c++)null != b.cb[c] && zi(b.cb[c]) && (b.cb[c] = null); if (null != a.h.xa && a.h.Mf) return a.mj = a.h.jc, a.qf = 0, a.xb; if (null != a.h.cf) return a.h.cf.handle(), 0; if (!a.Gp) {
-        b = Ai(a); if (null != b) {
-            c = 0; var d; for (d = 0; d < a.wb; c++, d++) { for (; null == a.F[c];)c++; var e = a.F[c]; 32 <= e.Ma && (1110591041 == e.O.sc || 1110594637 == e.O.sc || 1110600435 == e.O.sc || 1110634490 == e.O.sc || 1110874198 == e.O.sc ? e.ext.Fz() : 1110590791 == e.O.sc && e.ext.Fz()) } for (d = c = 0; d < a.wb; c++, d++) {
-                for (; null == a.F[c];)c++; e = a.F[c]; if (0 !=
-                    (e.pa & Zh)) { var f = !1; if (e.b.mc == ui) { var g = e.O.$d.sd[e.v.jm]; if (u(g.Oc, "box2d8directions") || u(g.Oc, "box2dspring") || u(g.Oc, "box2dspaceship") || u(g.Oc, "box2dstatic") || u(g.Oc, "box2dracecar") || u(g.Oc, "box2daxial") || u(g.Oc, "box2dplatform") || u(g.Oc, "box2dbouncingball") || u(g.Oc, "box2dbackground")) f = !0 } 0 == f && 2 == e.Ma && b.Ez(e) }
-            } for (d = c = 0; d < a.wb; c++, d++)for (; null == a.F[c];)c++
-        } a.Gp = !0
-    } b = a.h.jc - a.mj; c = a.qf; a.qf = b; b -= c; a.Ak = b; a.yk += b; a.Lb += 1; a.yc = a.Ak * a.w.Xt / 1E3; a.Fo[a.wk] = b; a.wk++; 10 <= a.wk && (a.wk = 0); for (b = 0; 4 > b; b++)a.Ao[b] =
-        a.Jc[b]; for (b = 0; 4 > b; b++)a.Jc[b] = 0; for (b = a.h; null != b.xa && 0 != (b.Kh & Bi);)b = b.xa; c = b.nr; for (b = 0; 4 > b; b++)for (d = 0; 8 > d; d++)a.h.Nc[c[8 * b + d]] && (a.Jc[b] |= 1 << d); 1 == a.h.Cg ? a.Jc[0] |= a.h.va.mn() & a.Mr : 2 == a.h.Cg && (a.Jc[0] |= a.h.mn() & a.Mr); if (0 != a.$g) for (xi(a), a.fj = 0, a.h.Nc[200] && (a.fj |= 16), a.h.Nc[202] && (a.fj |= 32), b = 0; b < a.Or; b++)0 != (a.QB & 1) && (c = a.Jc[b] & 207, c |= a.fj, a.Jc[b] = c); else xi(a); for (b = 0; 4 > b; b++)c = a.Jc[b] & Sh[4 * a.Or + b], c &= a.yo[b], a.Jc[b] = c, c ^= a.Ao[b], a.zo[b] = c, 0 != c && (c &= a.Jc[b], 0 != (c & 240) ? (a.i.Kr = b, c = a.zo[b],
-            0 != (c & 240) && (a.i.vb = c, gg(a.i, -196615)), 0 != (c & 15) && (a.i.vb = c, gg(a.i, -196615))) : (d = a.i.cc[a.i.re[-Ci] + 4], 0 != d && (a.i.vb = c, Di(a.i, d, null)))); if (0 != a.wb) { b = a.wb; c = 0; do { for (a.Hr = 0; null == a.F[c];)c++; d = a.F[c]; d.Nt = d.pn; d.pn = null; d.pl && (a.vv = c, d.handle()); b += a.Hr; c++; b-- } while (0 != b) } a.Yc++; b = a.i; if (0 != (b.m.Ic & 16)) c = b.cc[b.re[-Ei] + 1], 0 != c && (b.cc[b.re[-Ei] + 1] = -1, Di(b, c, null), b.em = !0); else {
-                c = b.cc[b.re[-Fi] + 3]; 0 != c && Di(b, c, null); c = b.cc[b.re[-Ei] + 1]; var k; if (0 != c) {
-                    if (b.em) {
-                        g = null; d = c; do {
-                            f = b.nc[d]; if (f != g) for (g =
-                                f, e = f.Vb; e < f.Vb + f.ke; e++)k = f.mb[e], 0 == (k.Ha & Gi) && (k.Ha |= Hi); d++
-                        } while (null != b.nc[d])
-                    } Di(b, c, null); b.cc[b.re[-Ei] + 1] = 0; if (b.em) { g = null; d = c; do { f = b.nc[d]; if (f != g) for (g = f, e = f.Vb; e < f.Vb + f.ke; e++)k = f.mb[e], k.Ha &= ~Hi; d++ } while (null != b.nc[d]); b.em = !1 }
-                } c = b.cc[b.re[-Fi] + 2]; 0 != c && Di(b, c, null); c = b.cc[b.re[-Fi] + 1]; 0 != c && Di(b, c, null)
-            } b = a.i; d = !1; for (c = b.m.Ir; c;) {
-                if (b.m.qf >= c.jc) if (c.type == Ii) b.m.i.vb = c.name, e = b.cc[b.re[-Fi] + W.qs], 0 != e && Di(b, e, null), d = c.vs = !0; else for (0 == c.Zo && (c.Zo = b.m.qf); b.m.qf >= c.Zo;) {
-                    b.m.i.vb =
-                    c.name; b.m.i.Lr = c.index; e = b.cc[b.re[-Fi] + W.qs]; 0 != e && Di(b, e, null); c.index++; c.Aq--; if (0 == c.Aq) { d = c.vs = !0; break } c.Zo += c.qC
-                } c = c.next
-            } if (d) for (c = b.m.Ir, d = null; c;)e = c.next, c.vs ? null == d ? b.m.Ir = e : d.next = e : d = c, c = e; a.i.wv && 0 == (a.Ic & 16) && Di(a.i, 0, null); b = a.i; if (null != b.gj) { for (c = 0; c < b.gj.size(); c++)if (d = b.gj.get(c), null != d && 0 != d.code) switch (b.vb = d.vz, b.Kr = d.Uf, d.Tz) { case 0: gg(b, d.code); break; case 1: si(b, d.uz, d.code) }b.gj.clear() } if (0 != a.fm) for (b = 0; b < a.bg;) {
-                c = a.lj[b / 32]; if (0 != c) {
-                    for (d = a.lj[b / 32] = 0; 0 != c && 32 >
-                        d; d++)0 != (c & 1) && (e = a.F[b + d], null != e && 1 == e.Gb.Ge && si(a.i, e, e.Ma | -2162688), Ji(a, b + d, !1), a.fm--), c >>= 1; if (0 == a.fm) break
-                } b += 32
-            } a.doScroll(); a.i.xo = -1; a.Do++; if (0 == a.xb) return a.Pr; a.xb != Bb && 2 != a.xb && a.xb != Fb && a.xb != Db && 100 != a.xb && 4 != a.xb || gg(a.i, -65539); return a.xb
+    var b = a.h.Ub;
+    var c;
+
+    // Clear null or invalid elements from b.cb
+    for (c = 0; c < zb; c++) {
+        if (b.cb[c] != null && zi(b.cb[c])) {
+            b.cb[c] = null;
+        }
+    }
+
+    // Handle early return cases
+    if (a.h.xa != null && a.h.Mf) {
+        a.mj = a.h.jc;
+        a.qf = 0;
+        return a.xb;
+    }
+
+    if (a.h.cf != null) {
+        a.h.cf.handle();
+        return 0;
+    }
+
+    // Only proceed if not already processed
+    if (!a.Gp) {
+        b = Ai(a);
+
+        if (b != null) {
+            c = 0;
+            var d, e, f, g;
+
+            // Process first pass
+            for (d = 0; d < a.wb; c++, d++) {
+                while (a.F[c] == null) c++;
+                e = a.F[c];
+
+                if (e.Ma >= 32) {
+                    if (
+                        e.O.sc === 1110591041 || e.O.sc === 1110594637 ||
+                        e.O.sc === 1110600435 || e.O.sc === 1110634490 ||
+                        e.O.sc === 1110874198 || e.O.sc === 1110590791
+                    ) {
+                        e.ext.Fz();
+                    }
+                }
+            }
+
+            // Process second pass
+            for (d = c = 0; d < a.wb; c++, d++) {
+                while (a.F[c] == null) c++;
+                e = a.F[c];
+
+                if ((e.pa & Zh) !== 0) {
+                    f = false;
+
+                    if (e.b.mc == ui) {
+                        g = e.O.$d.sd[e.v.jm];
+                        if (u(g.Oc, "box2d8directions") || u(g.Oc, "box2dspring") || 
+                            u(g.Oc, "box2dspaceship") || u(g.Oc, "box2dstatic") ||
+                            u(g.Oc, "box2dracecar") || u(g.Oc, "box2daxial") ||
+                            u(g.Oc, "box2dplatform") || u(g.Oc, "box2dbouncingball") || 
+                            u(g.Oc, "box2dbackground")) {
+                            f = true;
+                        }
+                    }
+
+                    if (!f && e.Ma == 2) {
+                        b.Ez(e);
+                    }
+                }
+            }
+
+            a.Gp = true;
+        }
+    }
+
+    // Timing and state tracking
+    b = a.h.jc - a.mj;
+    c = a.qf;
+    a.qf = b;
+    b -= c;
+    a.Ak = b;
+    a.yk += b;
+    a.Lb += 1;
+    a.yc = (a.Ak * a.w.Xt) / 1000;
+
+    a.Fo[a.wk] = b;
+    a.wk++;
+    if (a.wk >= 10) a.wk = 0;
+
+    for (b = 0; b < 4; b++) {
+        a.Ao[b] = a.Jc[b];
+        a.Jc[b] = 0;
+    }
+
+    for (b = a.h; b.xa != null && (b.Kh & Bi) != 0;) {
+        b = b.xa;
+    }
+
+    c = b.nr;
+    if (!c) {
+        // Defensive: avoid crash, but you should fix the root cause!
+        console.error("b.nr is null in yi(), b:", b);
+        return a.xb;
+    }
+    for (b = 0; b < 4; b++) {
+        for (d = 0; d < 8; d++) {
+            if (a.h.Nc[c[8 * b + d]]) {
+                a.Jc[b] |= 1 << d;
+            }
+        }
+    }
+
+    if (a.h.Cg == 1) {
+        a.Jc[0] |= a.h.va.mn() & a.Mr;
+    } else if (a.h.Cg == 2) {
+        a.Jc[0] |= a.h.mn() & a.Mr;
+    }
+
+    if (a.$g != 0) {
+        xi(a);
+        a.fj = 0;
+        if (a.h.Nc[200]) a.fj |= 16;
+        if (a.h.Nc[202]) a.fj |= 32;
+
+        for (b = 0; b < a.Or; b++) {
+            if (a.QB & 1) {
+                c = a.Jc[b] & 207;
+                c |= a.fj;
+                a.Jc[b] = c;
+            }
+        }
+    } else {
+        xi(a);
+    }
+
+    // Input handling
+    for (b = 0; b < 4; b++) {
+        c = a.Jc[b] & Sh[4 * a.Or + b];
+        c &= a.yo[b];
+        a.Jc[b] = c;
+        c ^= a.Ao[b];
+        a.zo[b] = c;
+
+        if (c != 0) {
+            c &= a.Jc[b];
+
+            if ((c & 240) != 0) {
+                a.i.Kr = b;
+                if ((c & 240) != 0) {
+                    a.i.vb = c;
+                    gg(a.i, -196615);
+                }
+
+                if ((c & 15) != 0) {
+                    a.i.vb = c;
+                    gg(a.i, -196615);
+                }
+            } else {
+                d = a.i.cc[a.i.re[-Ci] + 4];
+                if (d != 0) {
+                    a.i.vb = c;
+                    Di(a.i, d, null);
+                }
+            }
+        }
+    }
+
+    // Object event handling
+    if (a.wb != 0) {
+        b = a.wb;
+        c = 0;
+
+        do {
+            a.Hr = 0;
+            while (a.F[c] == null) c++;
+            d = a.F[c];
+            d.Nt = d.pn;
+            d.pn = null;
+
+            if (d.pl) {
+                a.vv = c;
+                d.handle();
+            }
+
+            b += a.Hr;
+            c++;
+            b--;
+        } while (b != 0);
+    }
+
+    a.Yc++;
+
+    // System event handling
+    b = a.i;
+    // If tabbed out or lost focus, skip event handling to avoid null errors
+    if (!b.cc || !b.re) {
+        // Optionally, you can pause the game here if desired:
+        // a.G.pause(true);
+        return a.xb;
+    }
+    if ((b.m.Ic & 16) != 0) {
+        c = b.cc[b.re[-Ei] + 1];
+        if (c != 0) {
+            b.cc[b.re[-Ei] + 1] = -1;
+            Di(b, c, null);
+            b.em = true;
+        }
+    } else {
+        c = b.cc[b.re[-Fi] + 3];
+        if (c != 0) Di(b, c, null);
+
+        c = b.cc[b.re[-Ei] + 1];
+
+        if (c != 0) {
+            if (b.em) {
+                g = null;
+                d = c;
+                do {
+                    f = b.nc[d];
+                    if (f != g) {
+                        g = f;
+                        for (e = f.Vb; e < f.Vb + f.ke; e++) {
+                            k = f.mb[e];
+                            if ((k.Ha & Gi) === 0) {
+                                k.Ha |= Hi;
+                            }
+                        }
+                    }
+                    d++;
+                } while (b.nc[d] != null);
+            }
+
+            Di(b, c, null);
+            b.cc[b.re[-Ei] + 1] = 0;
+
+            if (b.em) {
+                g = null;
+                d = c;
+                do {
+                    f = b.nc[d];
+                    if (f != g) {
+                        g = f;
+                        for (e = f.Vb; e < f.Vb + f.ke; e++) {
+                            k = f.mb[e];
+                            k.Ha &= ~Hi;
+                        }
+                    }
+                    d++;
+                } while (b.nc[d] != null);
+                b.em = false;
+            }
+        }
+
+        c = b.cc[b.re[-Fi] + 2];
+        if (c != 0) Di(b, c, null);
+
+        c = b.cc[b.re[-Fi] + 1];
+        if (c != 0) Di(b, c, null);
+    }
+
+    // Timed events
+    b = a.i;
+    d = false;
+
+    for (c = b.m.Ir; c;) {
+        if (b.m.qf >= c.jc) {
+            if (c.type == Ii) {
+                b.m.i.vb = c.name;
+                e = b.cc[b.re[-Fi] + W.qs];
+                if (e != 0) Di(b, e, null);
+                d = c.vs = true;
+            } else {
+                if (c.Zo == 0) c.Zo = b.m.qf;
+                while (b.m.qf >= c.Zo) {
+                    b.m.i.vb = c.name;
+                    b.m.i.Lr = c.index;
+                    e = b.cc[b.re[-Fi] + W.qs];
+                    if (e != 0) Di(b, e, null);
+
+                    c.index++;
+                    c.Aq--;
+
+                    if (c.Aq == 0) {
+                        d = c.vs = true;
+                        break;
+                    }
+
+                    c.Zo += c.qC;
+                }
+            }
+        }
+
+        c = c.next;
+    }
+
+    // Cleanup finished events
+    if (d) {
+        for (c = b.m.Ir, d = null; c;) {
+            e = c.next;
+            if (c.vs) {
+                if (d == null) {
+                    b.m.Ir = e;
+                } else {
+                    d.next = e;
+                }
+            } else {
+                d = c;
+            }
+            c = e;
+        }
+    }
+
+    if (a.i.wv && (a.Ic & 16) == 0) {
+        Di(a.i, 0, null);
+    }
+
+    // Handle pending events
+    b = a.i;
+    if (b.gj != null) {
+        for (c = 0; c < b.gj.size(); c++) {
+            d = b.gj.get(c);
+            if (d != null && d.code != 0) {
+                b.vb = d.vz;
+                b.Kr = d.Uf;
+
+                switch (d.Tz) {
+                    case 0: gg(b, d.code); break;
+                    case 1: si(b, d.uz, d.code); break;
+                }
+            }
+        }
+        b.gj.clear();
+    }
+
+    // Final cleanup
+    if (a.fm != 0) {
+        for (b = 0; b < a.bg;) {
+            c = a.lj[Math.floor(b / 32)];
+            if (c != 0) {
+                for (d = 0; d < 32 && c != 0; d++) {
+                    if ((c & 1) != 0) {
+                        e = a.F[b + d];
+                        if (e != null && e.Gb.Ge == 1) {
+                            si(a.i, e, e.Ma | -2162688);
+                        }
+                        Ji(a, b + d, false);
+                        a.fm--;
+                    }
+                    c >>= 1;
+                }
+
+                if (a.fm == 0) break;
+            }
+            b += 32;
+        }
+    }
+
+    a.doScroll();
+    a.i.xo = -1;
+    a.Do++;
+
+    // Final state transitions
+    if (a.xb == 0) return a.Pr;
+
+    if (
+        a.xb != Bb && a.xb != 2 && a.xb != Fb &&
+        a.xb != Db && a.xb != 100 && a.xb != 4
+    ) {
+        return a.xb;
+    }
+
+    gg(a.i, -65539);
+    return a.xb;
 }
+
 function wh(a) {
     a.mj = a.h.jc; a.qf = 0; a.Lb = 0; a.xb = 0; a.Pr = 0; a.fm = 0; var b; for (b = 0; b < (a.bg + 31) / 32; b++)a.lj[b] = 0; a.ij = a.w.zl; a.jj = a.w.yl; a.rk = -480; a.vk = -300; a.pk = a.xd + 480; a.tk = a.yd + 300; b = a.P; a.Xh = b; b -= 64; 0 > b && (b = a.rk); a.qk = b; b = a.U; a.Yh = b; b -= 16; 0 > b && (b = a.vk); a.uk = b; b = a.P; b += a.ij + 64; b > a.xd && (b = a.pk); a.nk = b; b = a.U; b += a.jj + 16; b > a.yd && (b = a.tk); a.sk = b; a.hj = 0; a.Do = 0; a.yk = 0; for (b = a.mf = 0; 4 > b; b++)a.Jc[b] = 0, a.Ao[b] = 0, a.yo[b] = 255; a.fj = 0; a.i.Jp = !1; a.i.em = !1; a.Ho = 0; a.nf = null; a.tv = !1; a.uv = null; a.Bo = null; a.Co = null; a.Ir = null;
     for (b = 0; 10 > b; b++)a.Fo[b] = 20; a.wk = 0
@@ -853,7 +1198,20 @@ function Di(a, b, c) {
             h = a; for (d = 0; d < h.m.ee; d++)if (e = h.m.M[d], e.dr == h.Eo) for (e.Hc = h.Kb, g = e.hb, f = null; 0 == (g & 2147483648);)k = h.m.F[g], 0 != k.lq && (null != f ? f.ac = g : e.Za = g, k.ac = -1, f = k), g = k.Qb; Ck(a, a.de)
         }
     } else if (b++, null != a.nc[b]) for (d = a.nc[b]; d == e;) { b++; if (null == a.nc[b]) break; d = a.nc[b] } while (null != a.nc[b])
-} function si(a, b, c) { a.Lo = c; c = a.cc[b.iq + -(c >> 16)]; return 0 != c ? (Di(a, c, b), !0) : !1 } function gg(a, b) { var c = b & 65535; 0 != (c & 32768) && (c = 65536 - c); c = a.cc[a.re[c] + -(b >> 16)]; 0 != c && Di(a, c, null) }
+} 
+function si(a, b, c) { 
+    a.Lo = c; 
+    if (!a.cc) return false;
+    c = a.cc[b.iq + -(c >> 16)]; 
+    return 0 != c ? (Di(a, c, b), !0) : !1; 
+} 
+function gg(a, b) { 
+    var c = b & 65535; 
+    if (!a.cc) return;
+    0 != (c & 32768) && (c = 65536 - c); 
+    c = a.cc[a.re[c] + -(b >> 16)]; 
+    0 != c && Di(a, c, null); 
+}
 function Ek(a, b) { for (var c = b.aj, d; c < b.ka.length;) { d = b.ka[c + 1]; d = a.m.M[d]; if (0 == (d.hb & 2147483648)) return b.aj = c + 2, d.hb; c += 2 } return -1 } function Fk(a, b) { b.aj = 0; b.ur = !1; return Gk(a, b) } function Gk(a, b) { for (var c = b.aj, d; c < b.ka.length;) { d = b.ka[c + 1]; d = a.m.M[d]; if (d.Hc == a.Kb && (b.ur = !0, 0 == (d.Za & 2147483648))) return b.aj = c + 2, d.Za; c += 2 } return -1 }
 function Hk(a, b) {
     var c, d, e = a.ub[b & 32767]; if (e.sr != a.cj) {
