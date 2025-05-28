@@ -1,3 +1,13 @@
+let isWindowFocused = true;
+
+window.addEventListener('blur', () => {
+    isWindowFocused = false;
+});
+
+window.addEventListener('focus', () => {
+    isWindowFocused = true;
+});
+
 var aa = "function" == typeof Object.defineProperties ? Object.defineProperty : function(a, b, c) {
         if (c.get || c.set) throw new TypeError("ES3 does not support getters and setters.");
         a != Array.prototype && a != Object.prototype && (a[b] = c.value)
@@ -5260,6 +5270,7 @@ function xi(a) {
 }
 
 function yi(a) {
+    if (!isWindowFocused) return;
     var b = a.h.Ub,
         c;
     for (c = 0; c < zb; c++) null != b.cb[c] && zi(b.cb[c]) && (b.cb[c] = null);
