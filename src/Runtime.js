@@ -1,13 +1,3 @@
-let isWindowFocused = true;
-
-window.addEventListener('blur', () => {
-    isWindowFocused = false;
-});
-
-window.addEventListener('focus', () => {
-    isWindowFocused = true;
-});
-
 var aa = "function" == typeof Object.defineProperties ? Object.defineProperty : function(a, b, c) {
         if (c.get || c.set) throw new TypeError("ES3 does not support getters and setters.");
         a != Array.prototype && a != Object.prototype && (a[b] = c.value)
@@ -1109,14 +1099,18 @@ Mb.prototype = {
                 var c = 0,
                     d;
                 for (d = 0; d < a.wb; c++, d++) {
-                    for (; null == a.F[c];) c++;
+                    while (c < a.F.length && a.F[c] == null) c++;
+                    if (c >= a.F.length) break;
+
                     var e = a.F[c];
                     32 <= e.Ma && 1110590791 == e.O.sc && (1110591041 == b.O.sc ? b.ext.identifier == e.ext.identifier && e.ext.eB.add(b.ext) : 1110594637 == b.O.sc ? b.ext.identifier == e.ext.identifier &&
                         e.ext.rC.add(b.ext) : 1110874198 == b.O.sc ? b.ext.identifier == e.ext.identifier && e.ext.JB.add(b.ext) : 1110634490 == b.O.sc && b.ext.identifier == e.ext.identifier && e.ext.eC.add(b.ext))
                 }
                 if (1110634490 != b.O.sc)
                     for (d = c = 0; d < a.wb; c++, d++) {
-                        for (; null == a.F[c];) c++;
+                        while (c < a.F.length && a.F[c] == null) c++;
+                        if (c >= a.F.length) break;
+
                         e = a.F[c];
                         e.Ma == Pb && (e = Qb(e)) && b.ext.WB(e)
                     }
@@ -5270,7 +5264,6 @@ function xi(a) {
 }
 
 function yi(a) {
-    if (!isWindowFocused) return;
     var b = a.h.Ub,
         c;
     for (c = 0; c < zb; c++) null != b.cb[c] && zi(b.cb[c]) && (b.cb[c] = null);
@@ -5282,12 +5275,16 @@ function yi(a) {
             c = 0;
             var d;
             for (d = 0; d < a.wb; c++, d++) {
-                for (; null == a.F[c];) c++;
+                while (c < a.F.length && a.F[c] == null) c++;
+                if (c >= a.F.length) break;
+
                 var e = a.F[c];
                 32 <= e.Ma && (1110591041 == e.O.sc || 1110594637 == e.O.sc || 1110600435 == e.O.sc || 1110634490 == e.O.sc || 1110874198 == e.O.sc ? e.ext.Fz() : 1110590791 == e.O.sc && e.ext.Fz())
             }
             for (d = c = 0; d < a.wb; c++, d++) {
-                for (; null == a.F[c];) c++;
+                while (c < a.F.length && a.F[c] == null) c++;
+                if (c >= a.F.length) break;
+
                 e = a.F[c];
                 if (0 !=
                     (e.pa & Zh)) {
@@ -9150,7 +9147,9 @@ function V(a, b, c, d, e, f) {
                 a = this.app.G;
                 b = null;
                 for (e = c = 0; e < a.wb; e++) {
-                    for (; null == a.F[c];) c++;
+                    while (c < a.F.length && a.F[c] == null) c++;
+                    if (c >= a.F.length) break;
+
                     b = a.F[c];
                     c++;
                     if (b.jz == d) break
